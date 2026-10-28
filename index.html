@@ -5,6 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Victor Pow Yie Yuaw — Software Developer | Clean Editorial</title>
   <meta name="description" content="Software developer portfolio of Victor Pow Yie Yuaw. Engineering local AI pipelines, robust backend architectures, and physical computing systems.">
+  <meta property="og:title" content="Victor Pow Yie Yuaw — Software Developer | Clean Editorial">
+  <meta property="og:description" content="Software developer portfolio of Victor Pow Yie Yuaw. Engineering local AI pipelines, robust backend architectures, and physical computing systems.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="./style.css">
 </head>
 <body>
@@ -45,18 +49,16 @@
           Victor Pow Yie Yuaw
           <span class="author-role-tag">Software Developer</span>
         </h1>
-        
 
         <p class="editorial-intro">
           Interest-driven individual who likes to understand new concepts and technologies and when intrigued. Learning to optimize AI usage and free tools to produce desirable results in the most effective manner. Strongly believes automation is the upcoming benchmark.
         </p>
-        
 
         <div class="editorial-actions">
           <a href="#projects" class="btn-editorial solid">
             Explore Curated Projects &darr;
           </a>
-          <button id="copy-email-editorial" class="btn-editorial">
+          <button id="copy-email-editorial" class="btn-editorial" type="button">
             Copy Email Address
           </button>
           <a href="mailto:powyieyuaw@gmail.com" class="btn-editorial">
@@ -93,80 +95,8 @@
           <span class="section-num">02 / 03</span>
         </div>
 
-        <div class="tenure-list">
-          <!-- Ant International -->
-          <div class="tenure-block">
-            <div>
-              <div class="tenure-institution"><a href="https://www.ant-intl.com/en/" target="_blank">Ant International</a></div>
-              <div class="tenure-dates">01/2026 &mdash; 07/2026</div>
-            </div>
-            <div>
-              <div class="tenure-role-title">Backend Engineer Intern</div>
-              <ul class="tenure-notes">
-                <li>
-                  WorldFirst Onboarding KYB &amp; KYC form enhancements across multiple regions
-                </li>
-                <li>
-                  Implemented solutions to fetch relevant onboarding data, <strong>rescuing potential L3 users by 6%</strong>.
-                </li>
-                <li>
-                  Participated in internal Qoder skill review, providing insightful A/B Tested results for improvements.
-                </li>
-                <li>
-                  Contributed valid suggestions during joint debugging discussions across different teams.
-                </li>
-                <li>
-                  Consistently produced strictly formatted System Analysis documents recording all findings and solutions.
-                </li>
-              </ul>
-              <br>
-              <div class="skills-learned">Skills Learned</div>
-              <div class="skills-learned-list">
-                <span class="editorial-tag">Scrum Lifecycle</span>
-                <span class="editorial-tag">Software Architecture</span>
-                <span class="editorial-tag">Design Patterns</span>
-                <span class="editorial-tag">Agentic AI</span>
-                <span class="editorial-tag">Prompt Engineering</span>
-                <span class="editorial-tag">Context Management</span>
-                <span class="editorial-tag">Inter-team Communication</span>
-                <span class="editorial-tag">MCP Call</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Hashtech It Enterprise -->
-          <div class="tenure-block">
-            <div>
-              <div class="tenure-institution"><a href="https://www.facebook.com/HashtechItEnterprise/" target="_blank">Hashtech It Enterprise</a></div>
-              <div class="tenure-dates">11/2023 &mdash; 01/2024</div>
-            </div>
-            <div>
-              <div class="tenure-role-title">Technical Intern</div>
-              <ul class="tenure-notes">
-                <li>
-                  Diagnosed hardware failures across diverse consumer and corporate electronics and replaced faulty parts.
-                </li>
-                <li>
-                  Cleanly restored corrupted file systems and drive sectors for corporate clients with zero tolerance.
-                </li>
-                <li>
-                  Built a custom computer with specifically requested peripherals; benchmarked with completed drive setup.
-                </li>
-                <li>
-                  Deconstructed large volume of crypto-mining GPU for deep cleaning, refurbishing used components.
-                </li>
-              </ul>
-              <br>
-              <div class="skills-learned">Skills Learned</div>
-              <div class="skills-learned-list">
-                <span class="editorial-tag">Customer Requirements Capture</span>
-                <span class="editorial-tag">Operating Systems</span>
-                <span class="editorial-tag">Benchmarks</span>
-                <span class="editorial-tag">Attention to Details</span>
-              </div>
-            </div>
-          </div>
-        </div>
+        <!-- Rendered dynamically from portfolio-data.json -->
+        <div class="tenure-list" id="experience-list"></div>
       </div>
     </section>
 
@@ -178,88 +108,8 @@
           <span class="section-num">01 / 03</span>
         </div>
 
-        <!-- Project 1: Output Auditor -->
-        <article class="project-editorial-row" id="proj-editorial-output-auditor">
-          <div>
-            <h3 class="project-title-editorial">Output Auditor</h3>
-            <div class="project-meta-editorial">Local AI &bull; n8n &bull; RAG &bull; Loop Engineering</div>
-            <p class="project-desc-editorial">
-              A self-hosted automated evaluation pipeline constructed using prompt engineering, OpsX, and n8n orchestration. 
-              Executes localized Retrieval-Augmented Generation (RAG) leveraging ChromaDB vector store, Flask microservices, and Ollama local models to audit AI generation passes with zero cloud dependency.
-            </p>
-            <div class="tag-list-editorial">
-              <span class="editorial-tag">Python</span>
-              <span class="editorial-tag">n8n</span>
-              <span class="editorial-tag">OpenSpec</span>
-              <span class="editorial-tag">Flask</span>
-              <span class="editorial-tag">ChromaDB</span>
-              <span class="editorial-tag">Ollama</span>
-            </div>
-            <div>
-              <a href="https://github.com/vrybadplayer/Output-Auditor" target="_blank" rel="noopener noreferrer" class="btn-editorial solid">
-                Examine Repository &nearr;
-              </a>
-            </div>
-          </div>
-          <div class="project-figure">
-            <img src="./assets/OutputAuditor.png" alt="Output Auditor System Architecture and Telemetry Screen" loading="lazy">
-          </div>
-        </article>
-
-        <!-- Project 2: Personalized Humanizer -->
-        <article class="project-editorial-row" id="proj-editorial-personalized-humanizer">
-          <div>
-            <h3 class="project-title-editorial">Personalized Humanizer</h3>
-            <div class="project-meta-editorial">NLP Stylometry &bull; Syntax Modeling &bull; Ollama &bull; AI Detection</div>
-            <p class="project-desc-editorial">
-              Extracts unique stylometric signatures and idiosyncratic syntax from authentic hand-written and typed manuscripts. 
-              Generates profile-specific anti-AI instruction payloads and dynamic prompt wrappers, preventing unnatural cadence detection while helping students learn effective prompt engineering techniques.
-            </p>
-            <div class="tag-list-editorial">
-              <span class="editorial-tag">Python</span>
-              <span class="editorial-tag">TypeScript</span>
-              <span class="editorial-tag">Ollama</span>
-              <span class="editorial-tag">Stylometry</span>
-            </div>
-            <div>
-              <a href="https://github.com/vrybadplayer/Personalized-Humanizer" target="_blank" rel="noopener noreferrer" class="btn-editorial solid">
-                Examine Repository &nearr;
-              </a>
-            </div>
-          </div>
-          <div class="project-figure">
-            <img src="./assets/PersonalizedHumanizer.png" alt="Personalized Humanizer Stylometry Variance Graph" loading="lazy">
-          </div>
-        </article>
-
-        <!-- Project 3: IoT Smart Agriculture Irrigation System -->
-        <article class="project-editorial-row" id="proj-editorial-smart-irrigation">
-          <div>
-            <h3 class="project-title-editorial">IoT Smart Irrigation System</h3>
-            <div class="project-meta-editorial">Motion Detection &bull; C++ &bull; Flutter &bull; API &bull; Full-stack</div>
-            <p class="project-desc-editorial">
-              Final Year Project integrating hardware microcontroller circuits with a cross-platform Flutter application. 
-              Enables precision agricultural monitoring through real-time soil moisture sensors, telemetry sync, remote actuator controls, and motion-triggered security camera.
-            </p>
-            <div class="tag-list-editorial">
-              <span class="editorial-tag">Dart</span>
-              <span class="editorial-tag">C++</span>
-              <span class="editorial-tag">Arduino</span>
-              <span class="editorial-tag">ESP8266</span>
-            </div>
-            <div style="display: flex; gap: 10px; flex-wrap: wrap;">
-              <a href="https://github.com/vrybadplayer/ESP8266-FYP" target="_blank" rel="noopener noreferrer" class="btn-editorial solid">
-                Hardware (C++) &nearr;
-              </a>
-              <a href="https://github.com/vrybadplayer/final_year_project" target="_blank" rel="noopener noreferrer" class="btn-editorial">
-                Software (Dart) &nearr;
-              </a>
-            </div>
-          </div>
-          <div class="project-figure">
-            <img src="./assets/SmartIrrigationSystem.png" alt="IoT Smart Agriculture Irrigation Sensor Dashboard" loading="lazy">
-          </div>
-        </article>
+        <!-- Rendered dynamically from portfolio-data.json -->
+        <div id="projects-list"></div>
       </div>
     </section>
 

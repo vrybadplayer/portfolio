@@ -1,0 +1,123 @@
+{
+  "experiences": [
+    {
+      "institution": "Ant International",
+      "institutionUrl": "https://www.ant-intl.com/en/",
+      "period": "01/2026 — 07/2026",
+      "role": "Backend Engineer Intern",
+      "notes": [
+        "WorldFirst Onboarding KYB & KYC form enhancements across multiple regions",
+        "Implemented solutions to fetch relevant onboarding data, <strong>rescuing potential L3 users by 6%</strong>.",
+        "Participated in internal Qoder skill review, providing insightful A/B Tested results for improvements.",
+        "Contributed valid suggestions during joint debugging discussions across different teams.",
+        "Consistently produced strictly formatted System Analysis documents recording all findings and solutions."
+      ],
+      "skillsLearned": [
+        "Scrum Lifecycle",
+        "Software Architecture",
+        "Design Patterns",
+        "Agentic AI",
+        "Prompt Engineering",
+        "Context Management",
+        "Inter-team Communication",
+        "MCP Call"
+      ]
+    },
+    {
+      "institution": "Hashtech It Enterprise",
+      "institutionUrl": "https://www.facebook.com/HashtechItEnterprise/",
+      "period": "11/2023 — 01/2024",
+      "role": "Technical Intern",
+      "notes": [
+        "Diagnosed hardware failures across diverse consumer and corporate electronics and replaced faulty parts.",
+        "Cleanly restored corrupted file systems and drive sectors for corporate clients with zero tolerance.",
+        "Built a custom computer with specifically requested peripherals; benchmarked with completed drive setup.",
+        "Deconstructed large volume of crypto-mining GPU for deep cleaning, refurbishing used components."
+      ],
+      "skillsLearned": [
+        "Customer Requirements Capture",
+        "Operating Systems",
+        "Benchmarks",
+        "Attention to Details"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-editorial-output-auditor",
+      "title": "Output Auditor",
+      "meta": "Local AI • n8n • RAG • Loop Engineering",
+      "description": "A self-hosted automated evaluation pipeline constructed using prompt engineering, OpsX, and n8n orchestration. Executes localized Retrieval-Augmented Generation (RAG) leveraging ChromaDB vector store, Flask microservices, and Ollama local models to audit AI generation passes with zero cloud dependency.",
+      "tags": [
+        "Python",
+        "n8n",
+        "OpenSpec",
+        "Flask",
+        "ChromaDB",
+        "Ollama"
+      ],
+      "links": [
+        {
+          "text": "Examine Repository ↗",
+          "url": "https://github.com/vrybadplayer/Output-Auditor",
+          "solid": true
+        }
+      ],
+      "image": {
+        "src": "./assets/OutputAuditor.png",
+        "alt": "Output Auditor System Architecture and Telemetry Screen"
+      }
+    },
+    {
+      "id": "proj-editorial-personalized-humanizer",
+      "title": "Personalized Humanizer",
+      "meta": "NLP Stylometry • Syntax Modeling • Ollama • AI Detection",
+      "description": "Extracts unique stylometric signatures and idiosyncratic syntax from authentic hand-written and typed manuscripts. Generates profile-specific anti-AI instruction payloads and dynamic prompt wrappers, preventing unnatural cadence detection while helping students learn effective prompt engineering techniques.",
+      "tags": [
+        "Python",
+        "TypeScript",
+        "Ollama",
+        "Stylometry"
+      ],
+      "links": [
+        {
+          "text": "Examine Repository ↗",
+          "url": "https://github.com/vrybadplayer/Personalized-Humanizer",
+          "solid": true
+        }
+      ],
+      "image": {
+        "src": "./assets/PersonalizedHumanizer.png",
+        "alt": "Personalized Humanizer Stylometry Variance Graph"
+      }
+    },
+    {
+      "id": "proj-editorial-smart-irrigation",
+      "title": "IoT Smart Irrigation System",
+      "meta": "Motion Detection • C++ • Flutter • API • Full-stack",
+      "description": "Final Year Project integrating hardware microcontroller circuits with a cross-platform Flutter application. Enables precision agricultural monitoring through real-time soil moisture sensors, telemetry sync, remote actuator controls, and motion-triggered security camera.",
+      "tags": [
+        "Dart",
+        "C++",
+        "Arduino",
+        "ESP8266"
+      ],
+      "links": [
+        {
+          "text": "Hardware (C++) ↗",
+          "url": "https://github.com/vrybadplayer/ESP8266-FYP",
+          "solid": true
+        },
+        {
+          "text": "Software (Dart) ↗",
+          "url": "https://github.com/vrybadplayer/final_year_project",
+          "solid": false
+        }
+      ],
+      "image": {
+        "src": "./assets/SmartIrrigationSystem.png",
+        "alt": "IoT Smart Agriculture Irrigation Sensor Dashboard"
+      }
+    }
+  ]
+}
