@@ -69,26 +69,30 @@
       }
     },
     {
-      "id": "proj-editorial-personalized-humanizer",
-      "title": "Personalized Humanizer",
-      "meta": "NLP Stylometry • Syntax Modeling • Ollama • AI Detection",
-      "description": "Extracts unique stylometric signatures and idiosyncratic syntax from authentic hand-written and typed manuscripts. Generates profile-specific anti-AI instruction payloads and dynamic prompt wrappers, preventing unnatural cadence detection while helping students learn effective prompt engineering techniques.",
+      "id": "proj-editorial-heart-disease-prediction",
+      "title": "Heart Disease Prediction System & ML Pipeline",
+      "meta": "Python • Scikit-Learn • Flask • Clinical Evaluation Metric (CEM)",
+      "description": "Collaborative end-to-end clinical machine learning pipeline and interactive diagnostic web application predicting cardiovascular disease risk from patient biomarkers across five combined clinical cohorts. Features dual-stream feature preprocessing (StandardScaler & OneHotEncoder) with SMOTE class balancing, multi-model benchmarking across Random Forest, SVM, and ANN architectures using a custom clinically weighted Composite Evaluation Metric (CEM = 0.50×Recall + 0.30×F2 + 0.20×ROC-AUC), and a containerized Flask diagnostic interface delivering real-time probability calibration.",
       "tags": [
         "Python",
-        "TypeScript",
-        "Ollama",
-        "Stylometry"
+        "Machine Learning",
+        "Scikit-Learn",
+        "Flask",
+        "SMOTE",
+        "Pandas",
+        "EDA",
+        "Biomarkers"
       ],
       "links": [
         {
           "text": "Examine Repository ↗",
-          "url": "https://github.com/vrybadplayer/Personalized-Humanizer",
+          "url": "https://github.com/vrybadplayer/Heart-Desease-Prediction",
           "solid": true
         }
       ],
       "image": {
-        "src": "./assets/PersonalizedHumanizer.png",
-        "alt": "Personalized Humanizer Stylometry Variance Graph"
+        "src": "./assets/HeartDiseasePrediction.png",
+        "alt": "Heart Disease Prediction Machine Learning Pipeline and Diagnostics Interface"
       }
     },
     {
@@ -117,6 +121,159 @@
       "image": {
         "src": "./assets/SmartIrrigationSystem.png",
         "alt": "IoT Smart Agriculture Irrigation Sensor Dashboard"
+      }
+    },
+    {
+      "id": "proj-editorial-replacement-system",
+      "title": "University Timetable & Replacement System",
+      "meta": "Laravel • Mediator Pattern • RESTful SOA • Eloquent ORM",
+      "description": "Engineered the core Timetable scheduling engine and central Mediator service within a multi-module university class replacement architecture. Implemented zero-clash scheduling algorithms across overlapping venues and cohorts, automated multi-week recurring schedule generation, and secured stateless inter-module RESTful communication preventing IDOR and session hijacking.",
+      "tags": [
+        "PHP",
+        "Laravel",
+        "MySQL",
+        "Eloquent ORM",
+        "Mediator Pattern",
+        "RESTful API",
+        "SOA"
+      ],
+      "links": [
+        {
+          "text": "Examine Repository ↗",
+          "url": "https://github.com/vrybadplayer/replacementSystem",
+          "solid": true
+        }
+      ],
+      "image": {
+        "src": "./assets/ReplacementSystem.png",
+        "alt": "University Timetable and Class Replacement Architecture Diagram"
+      }
+    },
+    {
+      "id": "proj-editorial-fine-dim-sum",
+      "title": "FineDimSum - Restaurant Order & Security System",
+      "meta": "ASP.NET Core • MVC • Identity Security • Hardware Integration",
+      "description": "Architected comprehensive security and administrative back-office modules for a high-concurrency F&B ordering platform. Features brute-force lockout defenses with time-sensitive token verification, Google reCAPTCHA bot mitigation, webcam snapshot QR code validation, and a dynamic real-time table order dispatch lifecycle with inventory restock auto-triggers and asynchronous SMTP e-receipts.",
+      "tags": [
+        "C#",
+        "ASP.NET Core",
+        "Entity Framework",
+        "SQL Server",
+        "MVC",
+        "reCAPTCHA",
+        "AJAX",
+        "QR Scanner"
+      ],
+      "links": [
+        {
+          "text": "Examine Repository ↗",
+          "url": "https://github.com/vrybadplayer/FineDimSum",
+          "solid": true
+        }
+      ],
+      "image": {
+        "src": "./assets/FineDimSum.png",
+        "alt": "FineDimSum Admin Management and Order Tracking Console"
+      }
+    },
+    {
+      "id": "proj-editorial-dsa-donation-inventory",
+      "title": "Disaster Relief Donation & Inventory Engine",
+      "meta": "Java • Custom ADTs • Algorithm Optimization • Data Integrity",
+      "description": "Designed and implemented the core multi-entity Inventory control engine for an NGO donation and disaster distribution platform in pure Java. Constructed custom hand-crafted generic Abstract Data Types (custom dynamic ArrayList and ListInterface) without relying on java.util collections, orchestrating real-time synchronized balance updates and transactional consistency across donors, donees, and aid shipments.",
+      "tags": [
+        "Java",
+        "Data Structures",
+        "Algorithms",
+        "Custom ADTs",
+        "CLI Systems",
+        "OOP"
+      ],
+      "links": [
+        {
+          "text": "Examine Repository ↗",
+          "url": "https://github.com/vrybadplayer/DSA_Assignment",
+          "solid": true
+        }
+      ],
+      "image": {
+        "src": "./assets/DonationInventory.png",
+        "alt": "Disaster Relief Inventory and Data Structure Terminal"
+      }
+    },
+    {
+      "id": "proj-editorial-finecamp",
+      "title": "FineCamp - Secure E-Commerce & Telemetry Platform",
+      "meta": "PHP • OWASP Hardening • RBAC • MySQL Reporting",
+      "description": "Developed the core defense perimeter and executive telemetry portal for an outdoor equipment e-commerce platform. Hardened the application against OWASP Top 10 vulnerabilities utilizing PDO parameterized queries, progressive login failure throttling with single-use cryptographic token unlock workflows, strict multi-tiered session authorization guards, and SQL aggregate sales telemetry dashboards.",
+      "tags": [
+        "PHP",
+        "MySQL",
+        "PDO",
+        "Cybersecurity",
+        "PHPMailer",
+        "RBAC",
+        "OWASP"
+      ],
+      "links": [
+        {
+          "text": "Examine Repository ↗",
+          "url": "https://github.com/vrybadplayer/finecamp_public",
+          "solid": true
+        }
+      ],
+      "image": {
+        "src": "./assets/FineCamp.png",
+        "alt": "FineCamp Security Architecture and Sales Telemetry Dashboard"
+      }
+    },
+    {
+      "id": "proj-editorial-personalized-humanizer",
+      "title": "Personalized Humanizer",
+      "meta": "NLP Stylometry • Syntax Modeling • Ollama • AI Detection",
+      "description": "Extracts unique stylometric signatures and idiosyncratic syntax from authentic hand-written and typed manuscripts. Generates profile-specific anti-AI instruction payloads and dynamic prompt wrappers, preventing unnatural cadence detection while helping students learn effective prompt engineering techniques.",
+      "tags": [
+        "Python",
+        "TypeScript",
+        "Ollama",
+        "Stylometry"
+      ],
+      "links": [
+        {
+          "text": "Examine Repository ↗",
+          "url": "https://github.com/vrybadplayer/Personalized-Humanizer",
+          "solid": true
+        }
+      ],
+      "image": {
+        "src": "./assets/PersonalizedHumanizer.png",
+        "alt": "Personalized Humanizer Stylometry Variance Graph"
+      }
+    },
+    {
+      "id": "proj-editorial-smartlearn",
+      "title": "SmartLearn - E-Learning Course Commerce System",
+      "meta": "Java EE • JSP & Servlets • MVC Pattern • Derby Database",
+      "description": "Built the catalog management, interactive review engine, and shopping cart persistence modules for an e-learning course marketplace. Applied strict Java EE MVC design with JSP Servlets, custom JavaBean domain models, and relational persistence via Apache Derby—delivering multi-attribute course search filters, staff CRUD pipelines, and unified checkout session state.",
+      "tags": [
+        "Java",
+        "JSP",
+        "Servlets",
+        "MVC",
+        "Apache Derby",
+        "JavaBeans",
+        "Web GUI"
+      ],
+      "links": [
+        {
+          "text": "Examine Repository ↗",
+          "url": "https://github.com/vrybadplayer/WebAppGUI_Assignment",
+          "solid": true
+        }
+      ],
+      "image": {
+        "src": "./assets/SmartLearn.png",
+        "alt": "SmartLearn Course Catalog and Review Management Interface"
       }
     }
   ]
